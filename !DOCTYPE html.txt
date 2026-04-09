@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kindertagespflege Bonn-Plittersdorf</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fef6e4;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ffb703, #fb8500);
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    header p {
+      font-size: 1.2em;
+    }
+
+    .container {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .section {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #fb8500;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff3cd;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #fb8500;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Kindertagespflege Bonn-Plittersdorf</h1>
+  <p>Liebevolle Betreuung für Ihr Kind</p>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>Willkommen</h2>
+    <p>
+      Herzlich willkommen in meiner Kindertagespflege in Bonn-Plittersdorf! Seit dem Jahr 2011 begleite ich mit viel Herz, Geduld und Erfahrung Kinder auf ihrem ganz persönlichen Entwicklungsweg. In einer liebevollen, familiären Atmosphäre betreue ich bis zu 5 Kinder und gehe individuell auf ihre Bedürfnisse, Interessen und Stärken ein.
+    </p>
+    <p>
+      Mir ist es besonders wichtig, dass sich jedes Kind bei mir sicher, geborgen und verstanden fühlt. Kinder sollen die Möglichkeit haben, in ihrem eigenen Tempo zu lernen, die Welt zu entdecken und ihre Persönlichkeit frei zu entfalten. Durch feste Strukturen im Alltag, kombiniert mit viel Raum für freies Spiel, entsteht eine ausgewogene Umgebung, in der sich Kinder wohlfühlen und wachsen können.
+    </p>
+    <p>
+      Meine Kindertagespflege orientiert sich am Montessori-Konzept. Das bedeutet, dass ich die Kinder dabei unterstütze, selbstständig zu handeln, eigene Erfahrungen zu sammeln und durch aktives Tun zu lernen. Nach dem Motto „Hilf mir, es selbst zu tun“ begleite ich die Kinder achtsam und fördere ihre natürliche Neugier.
+    </p>
+    <p>
+      Als gebürtige Peruanerin bringe ich außerdem meine kulturellen Wurzeln in den Alltag ein. Ich spreche Deutsch und Spanisch und ermögliche den Kindern spielerisch erste Einblicke in eine zweite Sprache und Kultur. Dies fördert nicht nur die sprachliche Entwicklung, sondern auch Offenheit und Interesse für andere Kulturen.
+    </p>
+    <p>
+      Eine vertrauensvolle Zusammenarbeit mit den Eltern ist für mich selbstverständlich. Ein regelmäßiger Austausch sorgt dafür, dass wir gemeinsam die bestmögliche Entwicklung der Kinder unterstützen können. Ich freue mich darauf, Ihr Kind ein Stück seines Weges begleiten zu dürfen.
+    </p>
+  </div>
+
+  <div class="section grid">
+    <div class="card">
+      <h3>Betreuung mit Herz</h3>
+      <p>Liebevolle Betreuung für bis zu 5 Kinder.</p>
+    </div>
+
+    <div class="card">
+      <h3>Montessori Konzept</h3>
+      <p>Lernen und Entdecken nach Montessori.</p>
+    </div>
+
+    <div class="card">
+      <h3>Erfahrung</h3>
+      <p>Seit 2011 als Tagesmutter tätig.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Über mich</h2>
+    <p>
+      Ich komme aus Peru und spreche Deutsch und Spanisch.
+      Mir ist es wichtig, Kinder individuell zu fördern und ihnen eine sichere,
+      liebevolle Umgebung zu bieten.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Kontakt</h2>
+    <p>Email: P_Mayorcas@hotmail.com</p>
+    <p>Telefon: 01777842320</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>Mit Herz & Erfahrung für Ihre Kleinen</p>
+</footer>
+
+</body>
+</html>
